@@ -1,69 +1,38 @@
-{
-  "nome": "Prof. Uriel Castellanos",
-  "bio": "Professor e Pesquisador. Área: Matemática, Educação e Cultura Digital.",
-  "foto": "https://github.com/urielcast.png",
-  "rodape": "Recursos Educacionais Abertos • Cultura Livre",
-  "secoes": [
-    {
-      "titulo": "Pessoal",
-      "icone": "💻",
-      "links": [
-        {
-          "titulo": "CV Lattes",
-          "subtitulo": "Currículo acadêmico CNPq",
-          "icone": "🎓",
-          "url": "https://busca-cv-lattes.cnpq.br/curriculo/6479213510946258"
-        },
-        {
-          "titulo": "Instagram",
-          "subtitulo": "@profurielcast",
-          "icone": "📸",
-          "url": "https://www.instagram.com/profurielcast/"
-        },
-        {
-          "titulo": "Eduplay (RNP)",
-          "subtitulo": "Canal de vídeos educacionais",
-          "icone": "▶️",
-          "url": "https://eduplay.rnp.br/app/canal/profurielcast"
-        },
-        {
-          "titulo": "Meu GitHub",
-          "subtitulo": "Repositórios e projetos abertos",
-          "icone": "💻",
-          "url": "https://github.com/urielcast"
-        }
-      ]
-    },
-    {
-      "titulo": "Sala de videoconferências",
-      "icone": "🧐",
-      "links": [
-        {
-          "titulo": "RNP-ECEM",
-          "subtitulo": "Sala de conferência web",
-          "icone": "🎥",
-          "url": "https://conferenciaweb.rnp.br/ufba/ecem",
-          "destaque": true
-        }
-      ]
-    },
-    {
-      "titulo": "Material didático (REA)",
-      "icone": "📖",
-      "links": [
-        {
-          "titulo": "História da Educação Matemática",
-          "subtitulo": "Material interativo aberto",
-          "icone": "📚",
-          "url": "https://urielcast.github.io/historia-da-educa-o-matematica/"
-        },
-        {
-          "titulo": "História da Matemática",
-          "subtitulo": "Material interativo aberto",
-          "icone": "📐",
-          "url": "https://urielcast.github.io/historia-da-matematica/"
-        }
-      ]
-    }
-  ]
-}
+Copyright (c) 2026 Uriel José Castellanos Aguirre
+
+Este repositório utiliza licenciamento duplo para separar o código-fonte
+do conteúdo educacional e historiográfico:
+
+------------------------------------------------------------------------
+1. CÓDIGO-FONTE (HTML, CSS, JavaScript) — Licença MIT
+------------------------------------------------------------------------
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------
+2. CONTEÚDO EDUCACIONAL, NOTAS CRÍTICAS E CURADORIA — CC BY-SA 4.0
+------------------------------------------------------------------------
+Os textos autorais, notas críticas, estrutura de dados e curadoria
+historiográfica estão licenciados sob a Licença Creative Commons
+Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0).
+
+Você tem o direito de compartilhar e adaptar o material para qualquer fim,
+desde que atribua o devido crédito ao autor, forneça um link para a licença
+e distribua suas contribuições sob a mesma licença.
+
+Texto completo da licença:
